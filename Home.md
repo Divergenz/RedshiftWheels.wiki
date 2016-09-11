@@ -1,5 +1,7 @@
 Welcome to the RedshiftWheels wiki!
+
 How to Setup:
+
 **Step 1:**
 Get SCAR DIVI 3.41 from http://www.scar-divi.com/
 
@@ -15,4 +17,12 @@ If SCAR looks for an image, you always try to minimize the search area, to do th
 ![](http://image.prntscr.com/image/884273f9ab904112a0ee8ae959cd85c7.png)
 And you also need to do the same thing for the wheel, there you need to target the center of the X at the cost of one platinum wheel spin(a few pixels off shouldn't matter).
 ![](http://image.prntscr.com/image/4bb3cb64ef7046549ad8a3247df8d567.png)
- 
+
+**Step 5 learn your shortkeys:**
+Ctrl+Alt+r to start the script
+Ctrl+Alt+s to stop the script and
+Ctrl+Alt+a to pause the script
+I tried to avoid loops, you cant exit without controlling your mouse, but to be sure, you should remember these shortkeys. Pausing a script can also help debugging, if something isn't working like it should.
+
+**Step 6 Hope it works:**
+Now you should be ready to go, you should disable rift invites while running the script, cause that can do ugly things while spinning. When starting the script, you should be on any page without an ad(initially, while spinning i never got an ad pop up). 
