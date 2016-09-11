@@ -26,4 +26,4 @@ And you also need to do the same thing for the wheel, there you need to target t
 I tried to avoid loops, you cant exit without controlling your mouse, but to be sure, you should remember these shortkeys. Pausing a script can also help debugging, if something isn't working like it should.
 
 **Step 6 Hope it works:**
-Now you should be ready to go, you should disable rift invites while running the script, cause that can do ugly things while spinning. When starting the script, you should be on any page without an ad(initially, while spinning i never got an ad pop up). 
+Now you should be ready to go, you should disable rift invites while running the script, cause that can do ugly things while spinning. Choose your mode by changing it in the script at line 12, there is rift for the rift wheel and plat for the platinum wheel.  When starting the script, you should be on any page without an ad(initially, while spinning i never got an ad pop up). 
