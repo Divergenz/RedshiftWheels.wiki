@@ -7,3 +7,5 @@ The second line in the program shows you a list of picture variables(number, whe
 * **arrow** A stripe from the right arrow ![](http://image.prntscr.com/image/d3891de2efc146b88fa547ec22917ae0.png)
 * **spin** The S from Spin, when your mouse isn't on the button ![](http://image.prntscr.com/image/5736c4f2334145a1be2a2449e9b9b037.png)
 * **number** A little square from the red dot with the amount of spins left ![](http://image.prntscr.com/image/061d65ab005a412d8cce221e366b1845.png)
+* **collect** A stripe with pure orange from the collect button ![](http://image.prntscr.com/image/07a2b651f3d043d6ac0c6d2ef6cbf506.png) 
+* **reveal** The R from Reveal All, you may need to spin a few times, to get something, with it... ![](http://image.prntscr.com/image/158a8f57e1884df7b4f08f92e6d89564.png)
