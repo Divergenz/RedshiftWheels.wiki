@@ -8,4 +8,4 @@ You have to use Firefox. I tried with Chrome, but Chrome and Redshift have alot 
 
 Step 3 setting target:
 After you copied the code from SpinningWheels.scar to your SCAR and saved it, you need to select the target. Find the crosshair in the toolbar, click and drag it, until you see the red outline around the game.
-![](http://image.prntscr.com/image/bc72345b01b7411da97febb273b0427f.png) 
+![http://prnt.sc/cgocou for bigger image](http://image.prntscr.com/image/bc72345b01b7411da97febb273b0427f.png) 
