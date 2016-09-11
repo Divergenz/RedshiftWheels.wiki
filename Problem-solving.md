@@ -5,3 +5,4 @@ The second line in the program shows you a list of picture variables(number, whe
 * **wheel** I took a litte stripe of the Wheel Symbol in the game ![](http://image.prntscr.com/image/27dae19e234e438395b586b8886a62df.png)
 * **plat** A litte peace from the Platinum Coin ![](http://image.prntscr.com/image/6ebcf7a039924aaab090b884ae931f39.png)
 * **arrow** A stripe from the right arrow ![](http://image.prntscr.com/image/d3891de2efc146b88fa547ec22917ae0.png)
+* **spin** The S from Spin, when your mouse isn't on the button ![](http://image.prntscr.com/image/5736c4f2334145a1be2a2449e9b9b037.png)
